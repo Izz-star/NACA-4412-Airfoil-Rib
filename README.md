@@ -103,7 +103,6 @@ The rib geometry is refined in Fusion 360 and exported into STL format for subse
 - Balancing structural requirements and material efficiency.
 - Preparing 3D CAD models for additive manufacturing.
 
----
 
 
 <!-- Kalau file di bawah ini udah di-upload ke folder yang sesuai, hapus tanda komentar ini biar barisnya muncul di tabel:
